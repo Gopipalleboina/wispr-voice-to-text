@@ -31,7 +31,7 @@ async function sendToDeepgram(blob) {
     {
       method: "POST",
       headers: {
-        "Authorization": "Token f58b50b837a9aa13020f5935f51d41378d6d5116",
+        "Authorization": "Token YOUR_DEEPGRAM_API_KEY",
         "Content-Type": "audio/webm"
       },
       body: blob
